@@ -1,5 +1,5 @@
  - 👋 Hi, I’m @Leoxenon
- - 👀 I’m interested in AI, cloud computing, and software development. I'm constantly exploring new ways to collaborate agents utilizing LLMs in Minecraft.
+ - 👀 I’m interested in deep learning, cloud computing, and software development. I'm constantly exploring new ways to collaborate agents utilizing LLMs in Minecraft.
  - 🌱 I’m currently learning advanced algorithms for prediction purpose on Full modal sequence dataset.
  - 💞️ I’m looking to collaborate on projects related to deep learning, reinforcement learning algorithms, multi-agent collaboration. I believe in the power of teamwork to bring innovative ideas to life.
  - 📫 How to reach me:
